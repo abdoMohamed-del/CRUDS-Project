@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUDS</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="continar">
+        <div class="text">
+            <h2>CRUDS</h2>
+            <p>CREATE READ UPDATE DELETE SEARCH</p>
+        </div>
+        <input type="text" class="title" placeholder="title">
+        <div class="allBrice">
+            <input onkeyup="gettotal()" class="price" type="text" placeholder="price">
+            <input onkeyup="gettotal()" type="text" class="taxes" placeholder="taxes">
+            <input onkeyup="gettotal()" type="text" class="ads" placeholder="ads">
+            <input onkeyup="gettotal()" type="text" class="discount" placeholder="discount">
+            <span class="total"></span>
+        </div>
+        <input type="text" class="count" placeholder="count">
+        <input type="text" class="catogory" placeholder="category">
+        <button type="submit" class="create">Create</button>
+        <div class="search">
+            <input onkeyup=" searchData(this.value)" type="text" class="searchInput" placeholder="search">
+            <div class="typesearch">
+                <button onclick=" typeSearch(this.id)" id="title" class="byTitle">Search By Title</button>
+                <button onclick=" typeSearch(this.id)" id="category" class="byCatogory">Search By Catogory</button>
+            </div>
+        <button class="deletAll"> Delete All</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>title</th>
+                        <th>price</th>
+                        <th>taxes</th>
+                        <th>ads</th>
+                        <th>discount</th>
+                        <th>total</th>
+                        <th>category</th>
+                        <th>update</th>
+                        <th>delete</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
